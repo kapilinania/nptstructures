@@ -316,12 +316,14 @@ document.addEventListener('DOMContentLoaded', function () {
             const slides = slider.querySelectorAll('.slide');
             if (slides.length === 0) return;
 
-            let currentSlide = 0;
-
             // Set first slide active if not already
             if (!slider.querySelector('.slide.active')) {
                 slides[0].classList.add('active');
             }
+
+            if (slides.length <= 1) return;
+
+            let currentSlide = 0;
 
             setInterval(() => {
                 slides[currentSlide].classList.remove('active');
