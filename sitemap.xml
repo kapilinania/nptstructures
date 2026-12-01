@@ -1,66 +1,119 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset 
+<urlset
 xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 
+xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
 
   <!-- Homepage -->
   <url>
     <loc>https://nptstructures.com/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://nptstructures.com/assets/images/logo.png</image:loc>
+      <image:title>NPT Structures Logo — Chartered Structural Engineers</image:title>
+    </image:image>
   </url>
 
   <!-- Core Pages -->
   <url>
     <loc>https://nptstructures.com/services/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://nptstructures.com/assets/images/Structural%20Analysis/str1.png</image:loc>
+      <image:title>Structural Analysis and FEA Design Services</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nptstructures.com/assets/images/Non%20Destructive%20Testing/Rebound_Hammer.jpg</image:loc>
+      <image:title>Rebound Hammer Non-Destructive Concrete Testing</image:title>
+    </image:image>
   </url>
 
   <url>
     <loc>https://nptstructures.com/projects/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://nptstructures.com/assets/images/3D%20Designs/20.jpg</image:loc>
+      <image:title>Tekla 3D Industrial Steel Shed BIM Model</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nptstructures.com/assets/images/3D%20Designs/21.jpg</image:loc>
+      <image:title>Tekla 3D PEB and Mezzanine Steel Structure Model</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nptstructures.com/assets/images/3D%20Designs/22.jpg</image:loc>
+      <image:title>Tekla 3D Multi-Bay Industrial Warehouse Model</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nptstructures.com/assets/images/Detailed%20Drawings/5.jpg</image:loc>
+      <image:title>Anchor Bolt Plan and Base Plate GA Drawing</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nptstructures.com/assets/images/Detailed%20Drawings/6.jpg</image:loc>
+      <image:title>Structural Floor Plan and Braced Bay Layout</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nptstructures.com/assets/images/Detailed%20Drawings/7.jpg</image:loc>
+      <image:title>Roof Sheeting Plan and Ridge Connection Details</image:title>
+    </image:image>
   </url>
 
   <url>
     <loc>https://nptstructures.com/clients/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://nptstructures.com/assets/images/client/DR%20International%20School.jpg</image:loc>
+      <image:title>D.R. International School Structural Audit Project</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nptstructures.com/assets/images/client/Vandana%20Global.jpg</image:loc>
+      <image:title>Vandana Global Industrial Structural Engineering</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://nptstructures.com/contact/</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
 
   <url>
-    <loc>https://nptstructures.com/contact/</loc>
-    <lastmod>2026-04-20</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
     <loc>https://nptstructures.com/about/</loc>
-    <lastmod>2026-04-20</lastmod>
-    <changefreq>yearly</changefreq>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://nptstructures.com/assets/images/about-logo.png</image:loc>
+      <image:title>NPT Structures Structural Engineering Consultancy</image:title>
+    </image:image>
   </url>
 
   <url>
     <loc>https://nptstructures.com/founder/</loc>
-    <lastmod>2026-04-20</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.75</priority>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://nptstructures.com/assets/images/nishant.png</image:loc>
+      <image:title>Er. Nishant Tyagi — Chartered Structural Engineer (BITS Pilani)</image:title>
+    </image:image>
   </url>
 
   <url>
     <loc>https://nptstructures.com/career/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.75</priority>
   </url>
 
 </urlset>

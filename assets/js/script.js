@@ -348,8 +348,27 @@ document.addEventListener('DOMContentLoaded', function () {
     waFloat.href = "https://wa.me/918439007837";
     waFloat.className = "whatsapp-float";
     waFloat.target = "_blank";
-    waFloat.innerHTML = '<i class="fab fa-whatsapp whatsapp-icon"></i>';
+    waFloat.rel = "noopener noreferrer";
+    waFloat.setAttribute('aria-label', 'Chat with NPT Structures on WhatsApp');
+    waFloat.innerHTML = '<i class="fab fa-whatsapp whatsapp-icon" aria-hidden="true"></i>';
     document.body.appendChild(waFloat);
+
+    // --- FAQ Accordion Toggle ---
+    document.querySelectorAll('.faq-question').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const item = btn.closest('.faq-item');
+            const isOpen = item.classList.contains('active');
+            document.querySelectorAll('.faq-item.active').forEach(openItem => {
+                openItem.classList.remove('active');
+                const openBtn = openItem.querySelector('.faq-question');
+                if (openBtn) openBtn.setAttribute('aria-expanded', 'false');
+            });
+            if (!isOpen) {
+                item.classList.add('active');
+                btn.setAttribute('aria-expanded', 'true');
+            }
+        });
+    });
 
     // --- Contact Form Auto-Fill ---
     const urlParams = new URLSearchParams(window.location.search);

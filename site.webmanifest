@@ -1,0 +1,17 @@
+{
+  "name": "NPT Structures — Chartered Structural Engineers",
+  "short_name": "NPT Structures",
+  "description": "Chartered Engineer (CEng) Structural Engineering Consultancy in Meerut serving Pan India: Structural Analysis, PEB & Tekla 3D Detailing, Structural Audits, and NDT Testing.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d1b2a",
+  "theme_color": "#0d1b2a",
+  "icons": [
+    {
+      "src": "/assets/images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

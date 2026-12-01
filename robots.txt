@@ -1,17 +1,16 @@
 User-agent: *
 Allow: /
 
-# Block unnecessary system or sensitive paths (if they exist)
+# Block unnecessary system or sensitive paths
 Disallow: /admin/
 Disallow: /login/
 Disallow: /dashboard/
 Disallow: /cgi-bin/
+Disallow: /FOR%20SAMPLE/
 
-# Allow important assets
+# Allow important assets and downloadable engineering samples
 Allow: /assets/
-Allow: /css/
-Allow: /js/
-Allow: /images/
+Allow: /assets/samples/
 
 # Sitemap
 Sitemap: https://nptstructures.com/sitemap.xml
