@@ -117,10 +117,18 @@ document.addEventListener('DOMContentLoaded', function () {
                 modalMainImg.src = img;
                 modalMainImg.style.display = 'block';
 
-                // --- Dynamic Construction Gallery Logic ---
                 const type = this.getAttribute('data-type');
                 const id = parseInt(this.getAttribute('data-id'));
 
+                if (type === 'detailed' || type === '3d-design') {
+                    modalMainImg.style.objectFit = 'contain';
+                    modalMainImg.style.backgroundColor = '#0b1320';
+                } else {
+                    modalMainImg.style.objectFit = 'cover';
+                    modalMainImg.style.backgroundColor = 'transparent';
+                }
+
+                // --- Dynamic Construction Gallery Logic ---
                 if (type === 'construction' && id) {
                     // Show next 4 images (looping if needed, max 16)
                     const totalImages = 16;
@@ -148,10 +156,10 @@ document.addEventListener('DOMContentLoaded', function () {
                     }
                 } else if (type === 'detailed' && id) {
                     // --- Detailed Drawings Gallery Logic ---
-                    const totalImages = 4;
+                    const totalImages = 8;
 
-                    // Show all other 3 images as gallery
-                    for (let i = 1; i <= 3; i++) {
+                    // Show next 4 drawings as gallery
+                    for (let i = 1; i <= 4; i++) {
                         let nextId = id + i;
                         if (nextId > totalImages) nextId = nextId - totalImages;
 
@@ -167,9 +175,9 @@ document.addEventListener('DOMContentLoaded', function () {
                     }
                 } else if (type === '3d-design' && id) {
                     // --- 3D Designs Gallery Logic ---
-                    // Range: 7 to 19
+                    // Range: 7 to 23
                     const minId = 7;
-                    const maxId = 19;
+                    const maxId = 23;
 
                     // Show next 5 images
                     for (let i = 1; i <= 5; i++) {

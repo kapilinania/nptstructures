@@ -2363,3 +2363,142 @@ footer {
         gap: 30px;
     }
 }
+
+/* Sample Engineering Deliverables Grid (Projects Page) */
+#sample-deliverables {
+    scroll-margin-top: 100px;
+}
+
+.deliverables-subtitle {
+    margin-bottom: 30px;
+    color: var(--text-color);
+    opacity: 0.85;
+}
+
+.deliverables-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin-bottom: 50px;
+}
+
+.deliverable-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-top: 4px solid var(--secondary-color);
+    border-radius: 10px;
+    padding: 24px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: var(--transition);
+}
+
+.deliverable-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+.deliverable-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.deliverable-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 8px;
+    background: rgba(218, 165, 32, 0.14);
+    color: var(--secondary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    flex-shrink: 0;
+}
+
+.deliverable-badge {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 20px;
+    background: rgba(0, 51, 102, 0.08);
+    color: var(--primary-color);
+    letter-spacing: 0.3px;
+}
+
+[data-theme="dark"] .deliverable-badge {
+    background: rgba(100, 181, 246, 0.14);
+}
+
+.deliverable-card h4 {
+    color: var(--primary-color);
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+
+.deliverable-card p {
+    text-align: left;
+    font-size: 0.92rem;
+    color: var(--text-color);
+    opacity: 0.85;
+    margin-bottom: 14px;
+}
+
+.deliverable-meta {
+    font-size: 0.82rem;
+    color: var(--text-color);
+    opacity: 0.75;
+    margin-bottom: 18px;
+    padding-top: 10px;
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.deliverable-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.deliverable-btn {
+    flex: 1;
+    min-width: 110px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 9px 14px;
+    border-radius: 6px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    border: 1px solid var(--secondary-color);
+    transition: var(--transition);
+}
+
+.deliverable-btn-primary {
+    background-color: var(--secondary-color);
+    color: #ffffff;
+}
+
+.deliverable-btn-primary:hover {
+    background-color: transparent;
+    color: var(--secondary-color);
+}
+
+.deliverable-btn-outline {
+    background-color: transparent;
+    color: var(--primary-color);
+    border-color: var(--border-color);
+}
+
+.deliverable-btn-outline:hover {
+    border-color: var(--secondary-color);
+    color: var(--secondary-color);
+}
